@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "project": "example",
+  "commit": "0000000000000000000000000000000000000000",
+  "risk": "high",
+  "checks": {
+    "acceptance": {
+      "status": "pending",
+      "evidence": ""
+    },
+    "tests": {
+      "status": "pending",
+      "evidence": ""
+    },
+    "dependencies": {
+      "status": "pending",
+      "evidence": ""
+    },
+    "security_privacy": {
+      "status": "pending",
+      "evidence": ""
+    },
+    "rollback": {
+      "status": "pending",
+      "evidence": ""
+    },
+    "staging": {
+      "status": "pending",
+      "evidence": ""
+    },
+    "independent_review": {
+      "status": "pending",
+      "evidence": ""
+    }
+  }
+}
